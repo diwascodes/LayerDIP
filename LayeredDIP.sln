@@ -1,0 +1,16 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LayeredDIP.Web", "LayeredDIP.Web\LayeredDIP.Web.csproj", "{D001-0001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LayeredDIP.Business", "LayeredDIP.Business\LayeredDIP.Business.csproj", "{D001-0002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LayeredDIP.DataAccess", "LayeredDIP.DataAccess\LayeredDIP.DataAccess.csproj", "{D001-0003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LayeredDIP.Domain", "LayeredDIP.Domain\LayeredDIP.Domain.csproj", "{D001-0004}"
+EndProject
+Global
+  GlobalSection(SolutionConfigurationPlatforms) = preSolution
+    Debug|Any CPU = Debug|Any CPU
+    Release|Any CPU = Release|Any CPU
+  EndGlobalSection
+EndGlobal

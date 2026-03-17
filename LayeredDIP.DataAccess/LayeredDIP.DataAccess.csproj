@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.0" />
+    <!--
+      To swap to PostgreSQL: replace above with:
+      <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="8.0.0" />
+      Business layer needs zero changes.
+    -->
+  </ItemGroup>
+  <ItemGroup>
+    <!--
+      DataAccess references Business — the dependency is FLIPPED.
+      Classic:  Business references DataAccess
+      This:     DataAccess references Business
+
+      DataAccess needs Business to implement IProductRepository.
+      DataAccess needs Domain to work with Product entity.
+    -->
+    <ProjectReference Include="..\LayeredDIP.Business\LayeredDIP.Business.csproj" />
+    <ProjectReference Include="..\LayeredDIP.Domain\LayeredDIP.Domain.csproj" />
+  </ItemGroup>
+</Project>
